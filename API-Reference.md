@@ -1,4 +1,3 @@
-# API Reference
 The following section outlines the API of brawlpy.
 
 ## Version Info
