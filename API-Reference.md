@@ -18,8 +18,8 @@ class brawlpy.Client(token : str)
 | [async get_club](#await-get_clubtag--str)              | Get information about a single club by club tag.       |
 | [async get_club_members](#await-get_club_membersclubtag--str)      | Get a list of club members.                            |
 | [async brawlers](#await-brawlers)              | Get list of available brawlers.                        |
-| async get_brawler_byID      | Get information about a brawler by giving its ID.      |
-| async get_brawler_byName    | Get information about a brawler by giving its Name.    |
+| [async get_brawler_byID](#await-get_brawler_byIDbrawlerID--int)      | Get information about a brawler by giving its ID.      |
+| [async get_brawler_byName](#await-get_brawler_byNamename--str)    | Get information about a brawler by giving its Name.    |
 | async events                | Get event rotation for ongoing events.                 |
 | async get_players_rankings  | Get player rankings for a country or global rankings.  |
 | async get_brawlers_rankings | Get brawler rankings for a country or global rankings. |
@@ -91,4 +91,38 @@ Get list of all the available brawlers.
 
 **Return Type:** <br>
   List[Brawler]
+
+### ` await get_brawler_byID(brawlerID : int) `
+Get information about a brawler by their ID.
+
+**Raises:**
+
+ * BrawlerNotFound - Raised if you entered a invalid ID.
+
+**Parameters:**
+ 
+ * brawlerID (int) - The ID of the brawler that you wanna get the information of
+
+**Returns**
+  The Information about the brawler of the ID u entered
+
+**Return Type**
+  Brawler
+
+### ` await get_brawler_byName(name : str) `
+Get information about a brawler by their name.
+
+**Raises:**
+
+ * BrawlerNotFound - Raised if you entered a invalid Name.
+
+**Parameters:**
+ 
+ * name (str) - The name of the brawler that you wanna get the information of
+
+**Returns**
+  The Information about the brawler of the name u entered
+
+**Return Type**
+  Brawler
 
