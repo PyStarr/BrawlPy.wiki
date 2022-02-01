@@ -126,3 +126,11 @@ Get information about a brawler by their name.
 **Return Type**
   Brawler
 
+### ` await events() `
+Get event rotation for ongoing events.
+
+**Returns:** <br>
+  A list of all the events currently in rotation
+
+**Return Type:** <br>
+  List[Event]
