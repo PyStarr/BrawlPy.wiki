@@ -20,7 +20,7 @@ class brawlpy.Client(token : str)
 | [async brawlers](#await-brawlers)              | Get list of available brawlers.                        |
 | [async get_brawler_byID](#await-get_brawler_byIDbrawlerID--int)      | Get information about a brawler by giving its ID.      |
 | [async get_brawler_byName](#await-get_brawler_byNamename--str)    | Get information about a brawler by giving its Name.    |
-| async events                | Get event rotation for ongoing events.                 |
+| [async events](#await-events)                | Get event rotation for ongoing events.                 |
 | async get_players_rankings  | Get player rankings for a country or global rankings.  |
 | async get_brawlers_rankings | Get brawler rankings for a country or global rankings. |
 | async get_club_rankings     | Get club rankings for a country or global rankings.    |
@@ -64,7 +64,7 @@ Get list of recent battle results for a player. NOTE: It may take up to 30 minut
   BattleLogs
 
 **Return Type**
-  Dict
+  List[Dict]
 
 ### ` await get_club(tag : str) `
 Get information about a single clan by club tag. Club tags can be found in game.
@@ -133,4 +133,4 @@ Get event rotation for ongoing events.
   A list of all the events currently in rotation
 
 **Return Type:** <br>
-  List[Event]
+  List[Dict]
