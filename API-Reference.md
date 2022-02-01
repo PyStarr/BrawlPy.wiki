@@ -17,7 +17,7 @@ class brawlpy.Client(token : str)
 | [async get_battle_log](#await-get_battle_logtag--str)        | Get list of recent battle results for a player.        |
 | [async get_club](#await-get_clubtag--str)              | Get information about a single club by club tag.       |
 | [async get_club_members](#await-get_club_membersclubtag--str)      | Get a list of club members.                            |
-| async brawlers              | Get list of available brawlers.                        |
+| [async brawlers](#await-brawlers)              | Get list of available brawlers.                        |
 | async get_brawler_byID      | Get information about a brawler by giving its ID.      |
 | async get_brawler_byName    | Get information about a brawler by giving its Name.    |
 | async events                | Get event rotation for ongoing events.                 |
@@ -83,20 +83,12 @@ Get information about a single clan by club tag. Club tags can be found in game.
 **Return Type**
   Club
 
-### ` await get_club_members(clubTag : str) `
-Get information about a single player by player tag.
-Player tags can be found either in game or by from clan member list.
-
-**Raises:**
-
- * TagNotFoundError - Raised if you entered a invalid tag.
-
-**Parameters:**
- 
- * clubTag (str) - The tag of the club, that you wanna get the members off
+### ` await brawlers() `
+Get list of all the available brawlers.
 
 **Returns:** <br>
-  A list of all the members in the Club.
+  A list of all the brawlers available.
 
 **Return Type:** <br>
-  List[ClubMember]
+  List[Brawler]
+
