@@ -14,9 +14,9 @@ class brawlpy.Client(token : str)
 | Methods                     | What they do                                           |
 | :---------------------------| :----------------------------------------------------- |
 | [async get_player](#await-get_playertag--str)            | Get information about a single player by player tag.   |
-| async get_battle_log        | Get list of recent battle results for a player.        |
-| async get_club              | Get information about a single club by club tag.       |
-| async get_club_members      | Get a list of club members.                            |
+| [async get_battle_log](#await-get_battle_logtag--str)        | Get list of recent battle results for a player.        |
+| [async get_club](#await-get_clubtag--str)              | Get information about a single club by club tag.       |
+| [async get_club_members](#await-get_club_memberstag--str)      | Get a list of club members.                            |
 | async brawlers              | Get list of available brawlers.                        |
 | async get_brawler_byID      | Get information about a brawler by giving its ID.      |
 | async get_brawler_byName    | Get information about a brawler by giving its Name.    |
@@ -49,5 +49,54 @@ Player tags can be found either in game or by from clan member list.
 **Return Type:** <br>
   Player
 
+### ` await get_battle_log(tag : str) `
+Get list of recent battle results for a player. NOTE: It may take up to 30 minutes for a new battle to appear in the battlelog.
 
+**Raises:**
+
+ * TagNotFoundError - Raised if you entered a invalid tag.
+
+**Parameters:**
  
+ * tag (str) - The tag of the player, that you wanna get the battle logs of
+
+**Returns**
+  BattleLogs
+
+**Return Type**
+  Dict
+
+### ` await get_club(tag : str) `
+Get information about a single clan by club tag. Club tags can be found in game.
+
+**Raises:**
+
+ * TagNotFoundError - Raised if you entered a invalid tag.
+
+**Parameters:**
+ 
+ * tag (str) - The tag of the club, that you wanna get the information of
+
+**Returns**
+  The Information about the club of the tag u entered
+
+**Return Type**
+  Club
+
+### ` await get_club_members(clubTag : str) `
+Get information about a single player by player tag.
+Player tags can be found either in game or by from clan member list.
+
+**Raises:**
+
+ * TagNotFoundError - Raised if you entered a invalid tag.
+
+**Parameters:**
+ 
+ * clubTag (str) - The tag of the club, that you wanna get the members off
+
+**Returns:** <br>
+  A list of all the members in the Club.
+
+**Return Type:** <br>
+  List[ClubMember]
