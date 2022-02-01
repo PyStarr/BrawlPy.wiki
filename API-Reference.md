@@ -16,7 +16,7 @@ class brawlpy.Client(token : str)
 | [async get_player](#await-get_playertag--str)            | Get information about a single player by player tag.   |
 | [async get_battle_log](#await-get_battle_logtag--str)        | Get list of recent battle results for a player.        |
 | [async get_club](#await-get_clubtag--str)              | Get information about a single club by club tag.       |
-| [async get_club_members](#await-get_club_memberstag--str)      | Get a list of club members.                            |
+| [async get_club_members](#await-get_club_membersclubtag--str)      | Get a list of club members.                            |
 | async brawlers              | Get list of available brawlers.                        |
 | async get_brawler_byID      | Get information about a brawler by giving its ID.      |
 | async get_brawler_byName    | Get information about a brawler by giving its Name.    |
